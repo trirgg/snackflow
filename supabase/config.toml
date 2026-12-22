@@ -1,0 +1,12 @@
+project_id = "snackflow"
+[api]
+enabled = true
+[db]
+major_version = 15
+[auth]
+enabled = true
+site_url = "io.snackflow.app://login-callback"
+additional_redirect_urls = ["io.snackflow.app://login-callback"]
+enable_signup = false
+[functions.manage-user]
+verify_jwt = true

@@ -1,0 +1,33 @@
+name: snackflow
+description: Production planning and tracking for a snack factory.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  supabase_flutter: ^2.8.4
+  drift: ^2.23.1
+  sqlite3_flutter_libs: ^0.5.28
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  uuid: ^4.5.1
+  intl: any
+  connectivity_plus: ^6.1.2
+  excel: ^4.0.6
+  pdf: ^3.11.3
+  share_plus: ^10.1.4
+  cross_file: ^0.3.4+2
+  shared_preferences: ^2.3.5
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  drift_dev: ^2.23.1
+  build_runner: ^2.4.14
+flutter:
+  uses-material-design: true
